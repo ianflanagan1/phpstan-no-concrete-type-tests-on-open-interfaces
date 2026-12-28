@@ -17,7 +17,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "ianflanagan1/php-facts-interface-kinds": "dev-main",
+        "ianflanagan1/php-facts-interface-kinds": "^0.1",
         "phpstan/phpstan": "^2.4"
     },
     "require-dev": {
