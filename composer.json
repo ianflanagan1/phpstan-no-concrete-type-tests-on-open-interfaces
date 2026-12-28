@@ -51,11 +51,5 @@
             "infection/extension-installer": false
         },
         "sort-packages": true
-    },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "$HOME/projects/php/facts/interface-kinds"
-        }
-    ]
+    }
 }
